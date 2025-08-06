@@ -1,0 +1,25 @@
+{
+  "shop": {
+    "language": "en",
+    "currency": "INR"
+  },
+  "system": {
+    "extensions": [
+      {
+        "name": "sample",
+        "resolve": "extensions/sample",
+        "enabled": true
+      }
+    ],
+    "theme": "sample"
+  },
+  "themeConfig": {
+    "logo": {
+      "src": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSGQphbLQ2yN7NM6lx3i0kXffDuKMHuGnDViw&s",
+      "alt": "My Store",
+      "width": 150,
+      "height": 50
+    },
+    "copyRight": "© 2025 polo peelia. All Rights Reserved."
+  }
+}
